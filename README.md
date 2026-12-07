@@ -6,9 +6,15 @@ I'm an undergraduate researcher interested in applied machine learning, computer
 
 ## Featured projects
 
+### [Medical Device Telemetry Pipeline](https://github.com/Harrisaint/medical-device-telemetry)
+
+Containerized streaming data pipeline featuring replay-safe ingestion, schema validation, quarantine handling, and transactional hourly analytics. Reconciled 40,000 synthetic events across four local benchmark trials with zero missing or unexpected event IDs and an average batch-completion throughput of approximately 444 events/s. Includes 53 automated test cases and [passing hosted CI](https://github.com/Harrisaint/medical-device-telemetry/actions/runs/47778257367).
+
+*Python · Kafka · PostgreSQL · Airflow · Docker · Streamlit*
+
 ### [Cancer Histology Detection](https://github.com/Harrisaint/Cancer-Histology-Detection)
 
-End-to-end histopathology image classification system using MobileNetV2, FastAPI, and React. Achieved a reported validation AUC of 0.935 and malignant-class F1 of 0.91.
+End-to-end histopathology image classification system using MobileNetV2, FastAPI, and React. Achieved a reported image-level validation AUC of 0.935 and malignant-class F1 of 0.91.
 
 *TensorFlow · FastAPI · React · Computer Vision*
 
