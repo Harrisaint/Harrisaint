@@ -6,21 +6,25 @@ I'm an undergraduate researcher interested in applied machine learning, computer
 
 ## Featured projects
 
-### [Medical Device Telemetry Pipeline](https://github.com/Harrisaint/medical-device-telemetry)
+### [Cancer Histology Detection](https://github.com/Harrisaint/Cancer-Histology-Detection/tree/publication/portfolio-source)
 
-Containerized streaming data pipeline featuring replay-safe ingestion, schema validation, quarantine handling, and transactional hourly analytics. Reconciled 40,000 synthetic events across four local benchmark trials with zero missing or unexpected event IDs and an average batch-completion throughput of approximately 444 events/s. Includes 53 automated test cases and [passing hosted CI](https://github.com/Harrisaint/medical-device-telemetry/actions/runs/47778257367).
+End-to-end computer vision application using MobileNetV2, FastAPI, and React. Features validated image processing, explicit inference thresholds, statistical input-outlier detection, and SQLite inference monitoring. Verified with 15 passing backend and frontend tests.
 
-*Python · Kafka · PostgreSQL · Airflow · Docker · Streamlit*
-
-### [Cancer Histology Detection — improved source](https://github.com/Harrisaint/Cancer-Histology-Detection/tree/publication/portfolio-source)
-
-End-to-end histopathology image classification using MobileNetV2, FastAPI, and React, with validated image inputs, explicit inference thresholds, SQLite telemetry, and 15 locally passing backend and frontend tests. Historical image-level validation reported AUC of 0.935 and malignant-class F1 of 0.91; patient-independent performance has not been established. The improved source is public but has not been redeployed.
+Research-only. Historical image-level validation reported AUC of 0.935 and malignant-class F1 of 0.91; patient-independent performance is not established. These locally verified source changes have not been deployed to the existing live demo.
 
 *TensorFlow · FastAPI · React · Computer Vision*
 
+### [Medical Device Telemetry Pipeline](https://github.com/Harrisaint/medical-device-telemetry)
+
+Containerized streaming pipeline for synthetic device telemetry, featuring replay-safe ingestion, schema validation, and transactional hourly analytics. Reconciled 40,000 events across four local benchmark trials at an average batch-completion throughput of approximately 444 events/s, with zero missing or unexpected event IDs. Includes 53 automated tests and [passing hosted CI](https://github.com/Harrisaint/medical-device-telemetry/actions/runs/47778257367).
+
+The throughput measures finite batch completion, not steady-state capacity; the local single-broker setup provides no broker redundancy.
+
+*Python · Kafka · PostgreSQL · Airflow · Docker · Streamlit*
+
 ### [Clinical Risk Data Pipeline](https://github.com/Harrisaint/Clinical_Risk_Data_Pipeline)
 
-Cloud-based ETL pipeline for healthcare data processing, cleaning, storage, and analytics using AWS S3 and RDS PostgreSQL.
+Batch ETL for vital-sign CSV data from AWS S3 to RDS PostgreSQL, with duplicate removal, median imputation, timestamp parsing, and configurable database loading.
 
 *Python · AWS · PostgreSQL · Power BI*
 
