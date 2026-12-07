@@ -8,9 +8,9 @@ I'm an undergraduate researcher interested in applied machine learning, computer
 
 ### [Cancer Histology Detection](https://github.com/Harrisaint/Cancer-Histology-Detection/tree/publication/portfolio-source)
 
-End-to-end computer vision application using MobileNetV2, FastAPI, and React. Features validated image processing, explicit inference thresholds, statistical input-outlier detection, and SQLite inference monitoring. Verified with 15 passing backend and frontend tests.
+Computer vision application built with MobileNetV2, FastAPI, and React, with validated image inputs, explicit inference thresholds, statistical input-outlier warnings, and SQLite monitoring. Verified with 15 passing backend and frontend tests.
 
-Research-only. Historical image-level validation reported AUC of 0.935 and malignant-class F1 of 0.91; patient-independent performance is not established. These locally verified source changes have not been deployed to the existing live demo.
+Research-only. The updated implementation was verified locally and is not yet deployed.
 
 *TensorFlow · FastAPI · React · Computer Vision*
 
@@ -21,12 +21,6 @@ Containerized streaming pipeline for synthetic device telemetry, featuring repla
 The throughput measures finite batch completion, not steady-state capacity; the local single-broker setup provides no broker redundancy.
 
 *Python · Kafka · PostgreSQL · Airflow · Docker · Streamlit*
-
-### [Clinical Risk Data Pipeline](https://github.com/Harrisaint/Clinical_Risk_Data_Pipeline)
-
-Batch ETL for vital-sign CSV data from AWS S3 to RDS PostgreSQL, with duplicate removal, median imputation, timestamp parsing, and configurable database loading.
-
-*Python · AWS · PostgreSQL · Power BI*
 
 ## Research
 
